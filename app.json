@@ -30,7 +30,8 @@
     },
     "assetBundlePatterns": ["**/*"],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.app"
     },
     "android": {
       "adaptiveIcon": {
